@@ -1,0 +1,16 @@
+{
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Préparer la présentation",
+      "description": "Finaliser les diapositives du projet React.",
+      "status": "En cours"
+    },
+     {
+      "id": 2,
+      "title": "Lire la documentation",
+      "description": "Revoir les concepts de React Router.",
+      "status": "À faire"
+    }
+  ]
+}
